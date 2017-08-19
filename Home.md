@@ -19,5 +19,5 @@ This gem is based on the work already done in ManageIQ. You can find more inform
 
 Further information:
 
-* Developer documentation
-* User documentation
+* [[Developer documentation|Developer-documentation-front-page]]
+* [[User documentation|User-documentation-front-page]]
