@@ -17,3 +17,7 @@
 I.e. adding support for services [TODO]
 ### Generating events for the domain
 New events for a new domain [TODO]
+
+
+## API
+API documentation
