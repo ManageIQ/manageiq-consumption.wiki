@@ -33,8 +33,45 @@ There are three types of calculations that can applied to the rate. Calculation 
 
 ## Rate modifiers:
 - **Per time**: It is possible to define a rate per time (i.e. 5 $ per hour). It will be applied as many times as needed on the cycle
-- **Per unit**: You can define the same rate as 24$/day or 1$/hour, to make this easier to understand.
+- **Per unit**: You can define the same rate as 1$/Mbps or 1000$/Kbps, to make this easier to understand. There is a helper that translates between units.
+
+We differentiate between *SI* units (Mb = 1000 b), and *BINARY* units (Mib = 1024b)
 
 Defining per unit or per time won't modify the rates, 24$/day and 1$/hour are exactly the same rate (if you don't take into account 28, 29, 30, 31 days in month).
 
 - **Minimum step**: it defines the minimum amount considered. For instance, 1 b with a minimum step of 1MB will be considered as 1MB. Example: Red Hat rates are defined as x$ /year / par of sockets. Using 1 CPU per one month in a single socket 8 core CPU will be charged as 2 sockets one full year.
+
+
+## Tiers [TODO]:
+Many times, rates depend on an input parameter (i.e. you get a different price if you buy 1 candy that if you buy 1.000 of them). In IT, many times you get a free tier and a paid tier.
+Example 1:
+The price of the CPU is different depending on the number of CPU
+0-4 CPU -> 4$/month/CPU variable, 0 fixed
+5- CPU --> 5$/month/CPU. 16$ fixed
+
+A VM with 3 CPU will be charged 0 + 4 * 3 = 12$/month
+A VM with 6 CPU will have to options:
+ 1. Apply the tier in full (like the candy example): 16$ + 6 * 5$ = 46 $
+ 2. Apply the tier only with the metrics within the tier: 16$ + (6-4) * 5$ = 26$
+ 3. Apply all tiers with the metrics within the tier: 4 * 4 + 2 * 5 +16 = 42$
+
+Depending on the circumstances, the three strategies can be used.
+
+In addition, tiers can depend on other parameters in the context:
+0 - 100 users in the system --> 5$ /user /month
+101 - users in the system -> 4$ / user /month
+
+In this case, the number of users in the system needs to be part of the context of the calculation, and be used to determine the tier to be used.
+
+
+
+
+
+
+## Discounts [TODO]:
+Types of discounts:
+- Rate discounts, are applied after the rate has been done (rate modificators)
+- Billing time discounts, applied when billing is done
+
+Discounts can be a fixed amount or a percentage of total. Normally they should not make the charge to go below 0.
+
