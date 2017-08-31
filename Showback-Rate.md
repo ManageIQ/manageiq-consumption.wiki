@@ -6,7 +6,7 @@ A rate consists on an input value (value) and a fixed and variable rate:
 
     Cost = fixed_rate + f(variable_rate, value)
 
-Fixed rate is applied in full, independently of the input, while variable rates are applied depending on the input value.
+Fixed rate is applied in full, independently of the input, while variable rates are applied depending on the input value. When applying fixed rate, that can be prorated by time or not, depending on the calculation (see below)
 
 ## Screener
 
