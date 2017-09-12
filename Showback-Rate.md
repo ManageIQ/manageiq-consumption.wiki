@@ -1,6 +1,6 @@
 # Showback Rate
 
-A showback rate defines rate for a single measure in the data. Rates are not used individually, but as part of a [[Price plan|price-plan]]
+A showback rate defines rate for a single measure in the data. **Rates are not used individually, but as part of a [[Price plan|price-plan]]**
 
 A rate consists on an input value (value) and a fixed and variable rate:
 
