@@ -1,6 +1,6 @@
-# Showback Rate
+# Rate
 
-A showback rate defines rate for a single measure in the data. **Rates are not used individually, but as part of a [[Price plan|price-plan]]**
+A rate defines monetary value calcuations for a single measure in the data. **Rates are not used individually, but as part of a [[Price plan|price-plan]]**
 
 A rate consists on an input value (value) and a fixed and variable rate:
 
@@ -10,7 +10,7 @@ Fixed rate is applied in full, independently of the input, while variable rates 
 
 ## Screener
 
-Events are created with a context. That context can be anything (i.e. variables to use in rating, tier values, tags, etc).
+Data rollups are created with a context. That context can be anything (i.e. variables to use in rating, tier values, tags, etc).
 In order to be able to filter based on tags or rates, we compare the context with the rate screener.
 
 1. If screener is fully included in the context, the rate is used (i.e. the tag is present)
@@ -62,10 +62,6 @@ In addition, tiers can depend on other parameters in the context:
 101 - users in the system -> 4$ / user /month
 
 In this case, the number of users in the system needs to be part of the context of the calculation, and be used to determine the tier to be used.
-
-
-
-
 
 
 ## Discounts [TODO]:
