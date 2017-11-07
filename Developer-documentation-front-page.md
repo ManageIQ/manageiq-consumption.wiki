@@ -3,12 +3,12 @@
 ## Architecture
 ![Architecture](https://user-images.githubusercontent.com/14937244/28582514-f237a07a-7165-11e7-8452-ca2e4cbb7fa3.png)
 
-- [[Showback Event]]
-- [[Showback Pool]]
-- [[Showback Charge]]
-- [[Showback Price Plan]]
-- [[Showback Pool]]
-- [[Showback Rate]]
+- [[Data rollup]]
+- [[Envelope]]
+- [[Data View]]
+- [[Price Plan]]
+- [[Envelope]]
+- [[Rate]]
 
 
 ## Main use cases
